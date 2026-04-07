@@ -1,0 +1,23 @@
+{
+  "name": "frontier",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsc && node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "@prisma/client": "^7.6.0",
+    "@solana/web3.js": "^1.98.4",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "prisma": "^7.6.0",
+    "telegraf": "^4.16.3",
+    "typescript": "^6.0.2"
+  }
+}
